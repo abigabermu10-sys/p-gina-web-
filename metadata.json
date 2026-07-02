@@ -1,0 +1,6 @@
+{
+  "name": "Escala del Engaño",
+  "description": "Página informativa interactiva y minimalista para adolescentes sobre la Escala del Engaño.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Times New Roman", Times, Baskerville, Georgia, serif;
+  --color-navy: #1E2C63;
+}
+
+body {
+  font-family: "Times New Roman", Times, Baskerville, Georgia, serif;
+  background-color: #ffffff;
+  color: #1E2C63; /* Navy Blue (#1E2C63) */
+  overflow-x: hidden;
+}
+
+/* Smooth glowing transitions for menu selections */
+.glow-text-navy {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glow-text-navy:hover {
+  text-shadow: 0 0 15px rgba(30, 44, 99, 0.5), 0 0 30px rgba(30, 44, 99, 0.3);
+  letter-spacing: 0.05em;
+}
+
+.glow-text-white {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glow-text-white:hover {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.95), 0 0 35px rgba(59, 130, 246, 0.6);
+  letter-spacing: 0.05em;
+}
